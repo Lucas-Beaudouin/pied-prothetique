@@ -164,14 +164,14 @@ $('#tpbars')?.insertAdjacentHTML('beforebegin', '<p class="sub" style="margin:16
 
 /* Abaqus V2 : balayage un facteur à la fois (écart min / max en % à la référence) */
 const ab = [
-  // libellé, [min, max] course à 1 080 N, [min, max] effort maximal
-  ['E du PLA', [-20, 19], [-13, 21]],
-  ['Angle de pose', [-6, 7], [-1, 26]],
-  ['ν du PLA', [-5, 0], [0, 12]],
-  ['µ acier / PLA', [-1, 0], [-2, 7]],
-  ['µ PLA / PLA', [0, 0], [0, 0]],
+  // libellé, [min, max] course à 1 080 N, [min, max] course à 270 N, [min, max] effort maximal
+  ['E du PLA', [-20, 19], [-19, 17], [-13, 21]],
+  ['Angle de pose', [-6, 7], [-4, 4], [-1, 26]],
+  ['ν du PLA', [-5, 0], [-4, 0], [0, 12]],
+  ['µ acier / PLA', [-1, 0], [0, 0], [-2, 7]],
+  ['µ PLA / PLA', [0, 0], [0, 0], [0, 0]],
 ];
-const abRef = [['Course à 1 080 N', 'Référence : 7,6 mm de course de la planche à 1 080 N.'], ['Effort maximal', 'Effort maximal en fin d\'écrasement de la planche.']];
+const abRef = [['Course à 1 080 N', 'Référence ramenée au modèle du Bloc 2 : 24,71 mm à 1 080 N (essai : 32,4 mm).'], ['Course à 270 N', 'Référence ramenée au modèle du Bloc 2 : 17,07 mm à 270 N (essai : 20,1 mm).'], ['Effort maximal', 'Effort maximal en fin d\'écrasement de la planche, relevé dans le balayage brut.']];
 const sg = v => (v > 0 ? '+' : v < 0 ? '−' : '') + fr(Math.abs(v), 0);
 function drawAb(k) {
   const host = $('#abbars'); if (!host) return;
