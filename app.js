@@ -171,7 +171,7 @@ const ab = [
   ['µ acier / PLA', [-1, 0], [0, 0], [-2, 7]],
   ['µ PLA / PLA', [0, 0], [0, 0], [0, 0]],
 ];
-const abRef = [['Course à 1 080 N', 'Référence ramenée au modèle du Bloc 2 : 24,71 mm à 1 080 N (essai : 32,4 mm).'], ['Course à 270 N', 'Référence ramenée au modèle du Bloc 2 : 17,07 mm à 270 N (essai : 20,1 mm).'], ['Effort maximal', 'Effort maximal en fin d\'écrasement de la planche, relevé dans le balayage brut.']];
+const abRef = [['Course à 1 080 N', 'Référence ramenée au modèle du Bloc 2 : 24,71 mm à 1 080 N (essai : 32,4 mm).'], ['Course à 270 N', 'Référence ramenée au modèle du Bloc 2 : 17,07 mm à 270 N (essai : 20,1 mm).'], ['Effort maximal', 'Effort maximal en fin d\'écrasement de la planche.']];
 const sg = v => (v > 0 ? '+' : v < 0 ? '−' : '') + fr(Math.abs(v), 0);
 function drawAb(k) {
   const host = $('#abbars'); if (!host) return;
